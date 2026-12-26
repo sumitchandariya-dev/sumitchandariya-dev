@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**sumitchandariya-dev/sumitchandariya-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sumit Chandariya 👋
 
-Here are some ideas to get you started:
+### Flutter Developer | Android Development | Python FastAPI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an MCA student and aspiring software developer interested in building mobile applications and backend systems.
+
+- 🎓 Pursuing MCA at JG University, Ahmedabad
+- 📱 Interested in Flutter and Android Development
+- 🐍 Working with Python FastAPI and REST APIs
+- 🗄️ Working with MySQL databases
+- 🤖 Exploring AI-assisted development tools
+- 🌱 Improving my problem-solving and coding skills
+
+### 🛠️ Technical Skills
+
+- **Languages:** Dart, Java, Kotlin, Python, PHP, JavaScript
+- **Mobile:** Flutter, Android Development
+- **Backend:** Python FastAPI, PHP, REST APIs
+- **Database:** MySQL
+- **Web:** HTML, CSS, Bootstrap
+- **Tools:** Git, GitHub, Android Studio, VS Code
+
+### 🚀 Projects
+
+- Attendance Management System — Flutter, FastAPI, MySQL
+- Movie Booking System — Android Java, PHP, MySQL
+- Job Portal Application — Android Kotlin, PHP, MySQL
+- Backpack E-commerce System — PHP, MySQL, Bootstrap
+
+### 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/sumitchandariya962004
+- GitHub: https://github.com/sumitchandariya-dev
+- Email: chandariyasumit77@gmail.com
