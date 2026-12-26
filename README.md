@@ -23,7 +23,7 @@ I'm an MCA student and aspiring software developer interested in building mobile
 
 ### 🚀 Projects
 
-- Attendance Management System — Flutter, FastAPI, MySQL
+- Attendance Management System using wifi verification and face recognition — Flutter, FastAPI, MySQL
 - Movie Booking System — Android Java, PHP, MySQL
 - Job Portal Application — Android Kotlin, PHP, MySQL
 - Backpack E-commerce System — PHP, MySQL, Bootstrap
